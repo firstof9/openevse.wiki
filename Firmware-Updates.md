@@ -46,10 +46,11 @@ This increases the rate limit from 60 to **5,000 requests per hour**.
 
 ## Firmware Version Requirements
 
-Many integration features require a minimum firmware version. The **Controller Firmware** sensor (`sensor.openevse_controller_firmware`) always shows the currently installed version.
+The integration supports OpenEVSE WiFi firmware **2.x and above**. Many advanced features require a higher minimum version. The **Controller Firmware** sensor (`sensor.openevse_controller_firmware`) always shows the currently installed version.
 
 | Firmware | Features Unlocked |
 | :--- | :--- |
+| **2.x+** | Core sensors (status, current, voltage, energy, temperatures, WiFi signal), basic overrides |
 | **3.0.0+** | Daily/weekly/monthly/yearly energy usage sensors |
 | **4.0.0+** | RFID pairing (Learn RFID Tag button), Schedule Calendar |
 | **4.1.0+** | Manual Override switch, Solar PV Divert switch, Current Shaper switch, LED Brightness, Shaper diagnostic sensors, Vehicle SoC/Range/ETA sensors, Override State sensor/select |

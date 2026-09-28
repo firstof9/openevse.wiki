@@ -37,7 +37,7 @@ Welcome to the **OpenEVSE Home Assistant Integration** wiki! This integration pr
 | Requirement | Details |
 | :--- | :--- |
 | Home Assistant | **2024.5** or later |
-| OpenEVSE WiFi Firmware | **3.x** minimum; **4.x+** for full features |
+| OpenEVSE WiFi Firmware | **2.x** minimum; **4.x+** for full features |
 | Network | WiFi or Ethernet (LAN-only, no cloud) |
 | Installation | Via [HACS](https://hacs.xyz) (recommended) or manual |
 
