@@ -88,6 +88,16 @@ Go to **Settings → Devices & Services → OpenEVSE → Configure** and set the
 
 ---
 
+## Advisory Notifications & Repairs
+
+Firmware **5.1.0+** introduces advisory notifications on the charger. The integration automatically surfaces these in Home Assistant:
+
+- **Repairs Dashboard**: When an active advisory notification is detected, an issue is automatically created under **Settings → System → Repairs**.
+- **Acknowledging Notifications**: You can click into the repair issue and acknowledge (mute) the notification directly within Home Assistant, or call the `openevse.acknowledge_notification` service with the notification ID.
+- **Notification Sensors**: You can track total active advisories and overall severity with `sensor.openevse_notification_count` and `sensor.openevse_notification_severity`.
+
+---
+
 ## Reporting a Bug
 
 When filing a bug report, please include:

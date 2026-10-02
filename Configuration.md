@@ -40,6 +40,13 @@ After the integration is set up, you can configure advanced features by clicking
 
 **Settings → Devices & Services → OpenEVSE → Configure**
 
+When configuring options, you can choose from the following menu:
+- **Configure sensor entities**: Configure external power and vehicle sensors.
+- **Install TLS/SSL certificate**: Upload and install a TLS/SSL certificate and private key (requires firmware **4.0.0+**).
+- **Install root CA certificate**: Upload and install a trusted Root CA certificate (requires firmware **4.0.0+**).
+
+---
+
 ### External Sensor Inputs
 
 These sensors feed data *into* the charger for smart features like Solar PV Divert and Current Shaper.
@@ -69,6 +76,29 @@ These push vehicle and home battery state data to the charger to enable SoC/rang
 | Option | Purpose |
 | :--- | :--- |
 | **GitHub Personal Access Token** | Increases GitHub API rate limit from 60 to 5,000 req/hr for firmware update checks. Generate one at *GitHub → Settings → Developer settings → Personal access tokens*. No scopes required. |
+
+---
+
+### Install TLS/SSL Certificate *(firmware 4.0.0+)*
+
+Allows uploading and installing a TLS/SSL server certificate onto the OpenEVSE gateway directly from Home Assistant.
+
+| Field | Description | Required |
+| :--- | :--- | :--- |
+| **Certificate Name** | Identifier/name for the certificate (e.g. `web_server`) | Yes |
+| **Certificate** | PEM-formatted certificate file content (including `-----BEGIN CERTIFICATE-----` and `-----END CERTIFICATE-----`) | Yes |
+| **Private Key** | PEM-formatted private key content (including `-----BEGIN PRIVATE KEY-----` or `-----BEGIN RSA PRIVATE KEY-----`) | No |
+
+---
+
+### Install Root CA Certificate *(firmware 4.0.0+)*
+
+Allows installing a trusted Root CA certificate onto the OpenEVSE gateway directly from Home Assistant (e.g. for self-signed or local PKI certificates).
+
+| Field | Description | Required |
+| :--- | :--- | :--- |
+| **Certificate Name** | Identifier/name for the Root CA certificate (e.g. `root_ca`) | Yes |
+| **Certificate** | PEM-formatted Root CA certificate content (including `-----BEGIN CERTIFICATE-----` and `-----END CERTIFICATE-----`) | Yes |
 
 ---
 

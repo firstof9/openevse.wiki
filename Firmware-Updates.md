@@ -52,11 +52,13 @@ The integration supports OpenEVSE WiFi firmware **2.x and above**. Many advanced
 | :--- | :--- |
 | **2.x+** | Core sensors (status, current, voltage, energy, temperatures, WiFi signal), basic overrides |
 | **3.0.0+** | Daily/weekly/monthly/yearly energy usage sensors |
-| **4.0.0+** | RFID pairing (Learn RFID Tag button), Schedule Calendar |
+| **4.0.0+** | RFID pairing (Learn RFID Tag button), Schedule Calendar, Reset Energy Meter button/service, TLS/SSL and Root CA certificate installation |
 | **4.1.0+** | Manual Override switch, Solar PV Divert switch, Current Shaper switch, LED Brightness, Shaper diagnostic sensors, Vehicle SoC/Range/ETA sensors, Override State sensor/select |
 | **4.1.4+** | RFID Access switch |
 | **4.2.2+** | Current Power Usage (Actual) sensor |
 | **5.0.0+** | RFID user management services (`set_rfid_user`, `delete_rfid_user`, `get_rfid_users`) |
+| **5.1.0+** | Advisory notifications sensors (`notifications_count`, `notifications_severity`), notification services (`get_notifications`, `acknowledge_notification`), and Repairs integration |
+| **Controller 9.3.0+** | Stuck-Relay Recovery button |
 
 ---
 

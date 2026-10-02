@@ -314,6 +314,59 @@ response_variable: rfid_users
 
 ---
 
+## Energy Meter
+
+### `openevse.reset_energy_meter` *(requires firmware 4.0.0+)*
+
+Resets the OpenEVSE energy meter counter.
+
+| Parameter | Type | Required | Description |
+| :--- | :--- | :--- | :--- |
+| `hard` | `boolean` | No | Perform a hard reset instead of soft reset (default: `false`) |
+| `import` | `boolean` | No | Reset import energy counters (default: `false`) |
+
+```yaml
+action: openevse.reset_energy_meter
+target:
+  entity_id: sensor.openevse_charging_status
+data:
+  hard: false
+  import: false
+```
+
+---
+
+## Advisory Notifications
+
+### `openevse.get_notifications` *(requires firmware 5.1.0+)* *(returns response data)*
+
+Retrieves all active advisory notifications from the OpenEVSE charger.
+
+```yaml
+action: openevse.get_notifications
+target:
+  entity_id: sensor.openevse_charging_status
+response_variable: notifications
+```
+
+---
+
+### `openevse.acknowledge_notification` *(requires firmware 5.1.0+)*
+
+Acknowledges (mutes) an active advisory notification on the charger.
+
+| Parameter | Type | Required | Description |
+| :--- | :--- | :--- | :--- |
+| `notification_id` | `text` | **Yes** | The notification ID to acknowledge |
+
+```yaml
+action: openevse.acknowledge_notification
+target:
+  entity_id: sensor.openevse_charging_status
+data:
+  notification_id: "0"
+```
+
 ## Targeting by Device ID
 
 All services also accept a `device_id` target instead of an entity. This is useful in scripts and blueprints where you may not know entity names:

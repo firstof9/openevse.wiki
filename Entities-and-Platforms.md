@@ -46,6 +46,11 @@ The OpenEVSE integration exposes entities across **9 platforms**. Entities marke
 | Vehicle Battery Level | `vehicle_soc` | % | Requires firmware **4.1.0+**; pushed from external sensor |
 | Vehicle Range | `vehicle_range` | km | Requires firmware **4.1.0+**; pushed from external sensor |
 | Vehicle Charge Completion | `vehicle_eta` | Timestamp | Requires firmware **4.1.0+**; pushed from external sensor |
+| GFCI Trip Count | `gfi_trip_count` | — | Diagnostic counter (total_increasing) |
+| No Ground Trip Count | `no_gnd_trip_count` | — | Diagnostic counter (total_increasing) |
+| Stuck Relay Trip Count | `stuck_relay_trip_count` | — | Diagnostic counter (total_increasing) |
+| Notification Count | `notifications_count` | — | Diagnostic; active advisory notifications count (requires firmware **5.1.0+**) |
+| Notification Severity | `notifications_severity` | — | Diagnostic; highest severity: `none`, `info`, `warning`, `error` (requires firmware **5.1.0+**) |
 
 ---
 
@@ -87,6 +92,8 @@ The OpenEVSE integration exposes entities across **9 platforms**. Entities marke
 | Restart WiFi | `restart_wifi` | Any | Config category |
 | Restart EVSE | `restart_evse` | Any | Config category |
 | Learn RFID Tag | `add_rfid_tag` | **4.0.0+** | Puts charger in RFID pairing mode |
+| Stuck-Relay Recovery | `stuck_relay_recovery` | Controller **9.3.0+** | Diagnostic category; attempts stuck-relay recovery sequence |
+| Reset Energy Meter | `reset_energy_meter` | **4.0.0+** | Config category; performs soft reset of energy meter |
 
 ---
 
